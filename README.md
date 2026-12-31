@@ -2,7 +2,7 @@
 
 # Hello, I'm Elise 
 
-# Software Engineer · .NET · Azure · Bilingual English / French · Based in France · **Open to remote roles.**
+## Software Engineer · .NET · Azure · Bilingual English / French · Based in France · **Open to remote roles.**
 
 14+ years building and running production systems in C# and .NET. I own the web platform
 of a UK e-learning company end to end, from architecture to Azure hosting.
@@ -31,9 +31,9 @@ Multi-service account application: Razor Pages / MVC → REST API → gRPC API �
 
 <a id="bonjour"></a>
 
-# Elise L 
+# Bonjour 
 
-Développeuse .NET · Azure · Bilingue français / anglais · Basée en France · **Ouverte aux postes en télétravail**
+## Elise · Développeuse .NET · Azure · Bilingue français / anglais · Basée en France · **Ouverte aux postes en télétravail**
 
 Plus de 14 ans à concevoir et exploiter des systèmes en production en C# et .NET. Je gère de bout
 en bout la plateforme web d'une entreprise britannique d'e-learning, de l'architecture à l'hébergement Azure.
